@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlmodel
+python-dotenv
+twilio
+python-jose[cryptography]
+firebase-admin
